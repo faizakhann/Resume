@@ -1,0 +1,236 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 120%;
+
+    background-color: #000;
+    color: #fff;
+}
+
+/* MAIN PROFILE HEAD SECTION */
+
+#main {
+    width: 100%;
+    height: 100%;
+}
+
+#main_1 {
+    width: 100%;
+    height: 100%;
+}
+
+
+#profile_img {
+    background-image: url(https://images.unsplash.com/photo-1710183986384-56ae7f90ada5?q=80&w=1374&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+    background-position: center;
+    width: 250px;
+    height: 250px;
+    border-radius: 50%;
+    margin-top: 1%;
+    margin-left: 0.5%;
+
+}
+
+#info_head {
+    margin-top: -14%;
+    margin-left: 19.87%;
+
+}
+
+#info_head>h2 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 45px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+}
+
+
+#info_head .para {
+    font-family: "Montserrat", sans-serif;
+    font-size: 18px;
+    text-align: justify;
+    padding: 10px;
+    margin-left: -1%;
+}
+
+#info_head span {
+    color: #ff7613;
+    font-size: 50px;
+}
+
+
+#info_head .tag {
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    text-align: justify;
+    color: #727171;
+    font-weight: 500;
+}
+
+/* EXPERIENCE SECTION */
+
+#info_exper {
+    width: 30%;
+    margin-top: 3%;
+    margin-left: 2%;
+
+}
+
+#info_exper .line {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+#info_exper h3 {
+    font-size: 24px;
+    text-transform: uppercase;
+    font-family: "Montserrat", sans-serif;
+    color: #ff7613;
+}
+
+#info_exper p {
+    font-size: 16px;
+    font-family: "Montserrat", sans-serif;
+    text-align: justify;
+
+}
+
+#info_exper span {
+    color: #727171;
+    font-weight: 400;
+}
+
+
+/* EDUCATION SECTION */
+
+#info_edu {
+    width: 30%;
+    margin-top: -42%;
+    margin-left: 60%;
+}
+
+
+#info_edu h3 {
+    font-size: 24px;
+    text-transform: uppercase;
+    font-family: "Montserrat", sans-serif;
+    color: #ff7613;
+}
+
+#info_edu p {
+    font-size: 16px;
+    font-family: "Montserrat", sans-serif;
+    text-align: justify;
+}
+
+#info_edu span {
+    color: #727171;
+    font-weight: 400;
+    font-size: 20px;
+    font-weight: bold;
+
+}
+
+/* 
+SKILLS SECTION */
+
+.skill {
+    width: 40%;
+    margin-left: 2%;
+    margin-top: 2%;
+}
+
+.skill h3 {
+    font-size: 24px;
+    text-transform: uppercase;
+    font-family: "Montserrat", sans-serif;
+    color: #ff7613;
+}
+
+
+.skill {
+    margin-bottom: 20px;
+}
+
+.skill-name {
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 16px;
+    font-family: "Montserrat", sans-serif;
+    text-align: justify;
+}
+
+.bar {
+    background: #7271713d;
+    border-radius: 25px;
+    overflow: hidden;
+    height: 20px;
+
+}
+
+.bar-fill {
+    height: 100%;
+    text-align: right;
+    padding-right: 10px;
+    font-family: "Montserrat", sans-serif;
+    line-height: 20px;
+    background-color: #ff7613;
+    color: #727171;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+/* <!-- CONTACT SECTION --> */
+#contact {
+    width: 30%;
+    margin-top: 11%;
+    margin-left: 60%;
+}
+
+#contact h3 {
+    font-size: 24px;
+    text-transform: uppercase;
+    font-family: "Montserrat", sans-serif;
+    color: #ff7613;
+}
+
+#contact p {
+    font-size: 16px;
+    font-family: "Montserrat", sans-serif;
+    text-align: justify;
+}
+
+#contact span {
+    color: #727171;
+    font-weight: 400;
+    font-family: "Montserrat", sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+
+}
+
+#contact i {
+    padding: 8px;
+    margin: 6px;
+    font-size: 20px;
+    font-weight: 400;
+    font-weight: bold;
+    color: #727171;
+    font-family: "Montserrat", sans-serif;
+}
+
+#contact a {
+    text-decoration: none;
+    color: #727171;
+    font-size: 20px;
+    font-weight: 400;
+    font-weight: bold;
+    font-family: "Montserrat", sans-serif;
+}
